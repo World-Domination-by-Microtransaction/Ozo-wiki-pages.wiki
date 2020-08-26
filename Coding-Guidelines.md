@@ -17,6 +17,7 @@ Reason: Invites future errors.
 
 ### No abbreviations
 Reason: What is "obvious" is subjective. No forcing the reader to investigate what the name means.
+
 Exception: Short and quickly recognizable lambda expressions.
 
 ### Misc
