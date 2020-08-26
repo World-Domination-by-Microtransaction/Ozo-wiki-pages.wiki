@@ -1,25 +1,25 @@
 # Coding Guidelines
 
-## No '_' prefixes for fields
+### No '_' prefixes for fields
 If ambiguous, use 'this.' prefix.
 Source: https://stackoverflow.com/a/9782851 
 
-## { is preceeded by a newline
+### { is preceeded by a newline
 Reason: Apparently this is the case in C#.
 
-## PascalCase, camelCase, ALL_CAPS
+### PascalCase, camelCase, ALL_CAPS
 - PascalCase: method names, properties ([what are properties?](https://www.w3schools.com/cs/cs_properties.asp))
 - camelCase: local and field variable names
 - ALL_CAPS: constants
 
-## No omitting {} surrounding one-line if bodies
+### No omitting {} surrounding one-line if bodies
 Reason: Invites future errors.
 
-## No abbreviations
+### No abbreviations
 Reason: What is "obvious" is subjective. No forcing the reader to investigate what the name means.
 Exception: Short and quickly recognizable lambda expressions.
 
-## Misc
+### Misc
 - use auto formatting
 - no premature generalization / optimization
 - general [clean code rules](https://clean-code-developer.de/die-grade/)
