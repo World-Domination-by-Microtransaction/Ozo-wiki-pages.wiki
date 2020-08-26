@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 ### No '_' prefixes for fields
 If ambiguous, use 'this.' prefix.
 Source: https://stackoverflow.com/a/9782851 
