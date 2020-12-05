@@ -1,3 +1,4 @@
 - comment/uncomment codeblock Ctrl+K+C/Ctrl+K+U
 - auto format Ctrl+K, Ctrl+D
 - jump back,fordward ctrl+-, ctrl+shift+-
+- optimize imports Ctrl+R, Ctrl+G
