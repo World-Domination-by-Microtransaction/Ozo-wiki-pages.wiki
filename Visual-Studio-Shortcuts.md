@@ -2,4 +2,4 @@
 - auto format: Ctrl+K, Ctrl+D
 - jump back,fordward: ctrl+-, ctrl+shift+-
 - optimize imports: Ctrl+R, Ctrl+G
-- disable auto-completion (doesn't change suggestions): Ctrl+Alt+Space
+- enable/disable auto-completion (doesn't change suggestions): Ctrl+Alt+Space
