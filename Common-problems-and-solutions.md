@@ -14,3 +14,7 @@
 * **Problem**: Add IK to bones
 
   **Solution**: Go to pose mode, shift select two bones (e.g. foot control bone and shin), shift+I, add IK.
+
+* **Problem**: Clear parent
+
+  **Solution**: alt+P
