@@ -11,6 +11,6 @@
 
 
 ## Blender
-* **Problem**:
+* **Problem**: Add IK to bones
 
-  **Solution**:
+  **Solution**: Go to pose mode, shift select two bones (e.g. foot control bone and shin), shift+I, add IK.
