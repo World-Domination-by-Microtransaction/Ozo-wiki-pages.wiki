@@ -18,3 +18,7 @@
 * **Problem**: Clear parent
 
   **Solution**: alt+P
+
+* **Problem**: Symmetrize armature
+
+  **Solution**: Select armature, go to edit mode, select bones, 3D Viewport>Armature>Symmetrize
