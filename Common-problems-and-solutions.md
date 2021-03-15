@@ -21,7 +21,7 @@
 
 * **Problem**: Symmetrize armature
 
-  **Solution**: Select armature, go to edit mode, select bones, 3D Viewport>Armature>Symmetrize
+  **Solution**: Select armature, go to edit mode, select bones, 3D Viewport>Armature>Symmetrize. Make sure to have named your bones with a .L or .R prefix for symmetric auto-naming.
 
 * **Problem**: Reset bones in Pose mode
 
