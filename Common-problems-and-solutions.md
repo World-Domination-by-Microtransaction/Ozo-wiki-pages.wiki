@@ -22,3 +22,7 @@
 * **Problem**: Symmetrize armature
 
   **Solution**: Select armature, go to edit mode, select bones, 3D Viewport>Armature>Symmetrize
+
+* **Problem**: Reset bones in Pose mode
+
+  **Solution**: Alt+G to reset translation, Alt+R to reset rotation, Alt+S to reset scale. Or: 3D Viewport>Change to pose mode>Pose>Clear Transform>All
