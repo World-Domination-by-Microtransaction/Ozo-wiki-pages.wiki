@@ -21,18 +21,14 @@ The existing robot character uses root motion. This means your animation actuall
 * The animator controller is basically a state machine where you define how and why your different animations get blended. E.g. your first "state" you'll want to be an idle animation. Then if you press a button you'll want to transition into a new state "strike enemy" which playes a hitting animation and after that one is finished transition back to idle. Just examples. It's a bit more complicated, for the movement I've used a blend tree where it's able to blend seamlessly between the running and the strafing animation. Everything based on 2 axis, so later on the x and y values from wasd or a gamepad stick can control this blending. If you take a peek you'll see the number 10 everywhere. I can recommend this guy's videos about animation in general: https://www.youtube.com/watch?v=-FhvQDqmgmU&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO .
 
 #### The Movement Controller Skript
-
-
-
-
-
-* "animator.SetFloat(..." here we feed the values coming from the input device to the animator, so then the animator knows how to animate and in turn create root motion.
-* "OnAnimatorMove()" gets triggered (by unity) when the animator creates said root motion. We save it in a field so we can apply and reset it in the Update method. We add the delta position to the rigidbody.position if the character is on the ground, and add to our air-control velocity vector if it is in the air.
-* "Update()": if the character is on the ground we take the root motion vector, regard it as velocity, and combine it with the y component of the rigidbody velocity. The rigidbody component is the one component that is responsible for simulating our the position/velocity/accelleration in the world. We just enrich it with information from the animator and from whatever we want to do.
-* As we've combined these two, we apply the result to the rigidbody and reset the root motion field variable. If we're not on the ground we'll just reset the root motion and apply nothing else, meaning we'll keep our velocity and will just be affected by drag and gravity.
-* "MOVEMENT_SCALING_FACTOR" there's the number 10 again.
-* "IsGrounded()" casts a ray from above the ground into the ground. If it will hit any collider (e.g. the ground) it returns true. This is a bit finniky because of the origin position. This depends on your model, so you'll have to adapt this. You can use the exposed "isGroundedRayOriginOffset" vector to make changes from the inspector window. Uncomment the debug.DrawRay to see the ray in the scene view.
-* "OnMove(...), OnJump(...)" these two methods are not called within the script but are called by the **PlayerInput** component.
+* In the beginning there is input coming from the Input system. The PlayerInput component calls OnJumpInput()/OnCrouchinput()/OnMoveInput(). Let's start with OnMovementInput. Here the field targetMovementInput is reassigned with the values from wasd/gamepad-stick.
+* ProcessMoveInputs() is called every frame (by the Update() method). Here we lerp between the new targetMovementInput and the previous currentMovementInput to get the new currentMovementInput. We then use it to steer the animator component, to go ahead and animate.
+* The animator component itself then calls OnAnimatorMove(). Here we add the deltaPosition to the position of our rigid body if the char is on the ground. And use the velocity of the animator to influence our air control velocity vector. The character already moves now.
+* If you go to ApplyMovement() (which is called every frame by Update()), you'll see that here we'll use the air control vector to apply a force to the rigid body, if we're not grounded. the air control vector is then reset (its x and z components, the y component is reset somewhere else).
+* HandleLookInputs(), also called each frame by Update() is to differentiate between mouse and gamepade input devices and to apply the inputs.
+* OnJumpInput(): If the character is grounded, apply an impulse in y direction once. If it's not grounded and we haven't released the jump button, we write the y component of the air control vector. If it's not grounded and we released the jump button, we reset the y component of the air control vector.
+* OnCrouchInput(): You should be able to follow this on your own now.
+* IsGrounded(): Make a raycast from the bottom of ankles of the character downwards. If it collides, we are grounded. Use Debug.DrawRay to adjust the ray vor your model, the necessary "isGroundedRayOriginOffset" variables are exposed to the unity editor.
 
 #### The Player Input Component
 * Copy the values from the one on the robot character.
