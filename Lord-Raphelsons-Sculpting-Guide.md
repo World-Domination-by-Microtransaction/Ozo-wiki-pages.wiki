@@ -2,13 +2,11 @@
 
 I'm summarizing my experiences while learning how to sculpt in blender. This articles isn't a complete step by step guide, its just a rough outline that may help the future me or someone else when going through this process.
 
-I really recommend using a drawing tablet for sculpting.
-
 
 ## Concept Art & Blueprints
 Try to create an inner picture of who character is going to be and then create a drawing of the character. Reference Images can help if you're out of ideas ([Artstation](https://www.artstation.com/) has a lot of concept art). The goal of this drawing is to capture the essence of who your character is and also very importantly to find the exact proportions and shape of the character. 
 
-Try to be as precise as possible, it helps a lot later to know as many details of how the shape of your character is supposed to look. Don't leave a lot of "blind spots": My experience was that all the things about my character, where I wasn't completely sure of how I want the shapes to look, turned out to be extremely hard to get them right when "improvising" while sculpting. Don't rush this stage, I think you can save a lot of time getting this right.
+Try to be as precise as possible, it helps a lot later to know as many details of how the shape of your character is supposed to look. Don't leave a lot of "blind spots": My experience was that all the things about my character, where I wasn't completely sure of how I want the shapes to look, turned out to be extremely hard to get them right when while sculpting. Don't rush this stage, I think you can save a lot of time getting this right.
 
 I recommend drawing directly in Photoshop (good brushes) if you have a drawing tablet, you can keep drawing on new layers and fade out the old ones until you're happy with shape. At first sketch roughly and then add details to the characters like coloring, clothing, equipment...
 
@@ -49,7 +47,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
-- When you change the original Armature, you will have to regenerate the Rigify-Rig. Before doing that, unparent all your meshes that are currently parented to the Rigify-Rig and then multiple select all of the meshes. Delete the empty **Armature Deform** modifier on the that last selected mesh and press **Make Links** from the **Object** Menu (in object mode) and then choose **Modifiers**.
+- When you change the original Armature, you will have to regenerate the Rigify-Rig. Before doing that, unparent all your meshes that are currently parented to the Rigify-Rig and then multiple select all of the meshes. Delete the empty **Armature Deform** modifier on the that last selected mesh and press **Make Links** from the **Object** Menu (in object mode) and then choose **Modifiers**. The reason why this is good practice is because every time you unparent your meshes from a rig, it will leave back an empty armature modifier.
 
 - When regenerating the Rigify-Rig you can directly overwrite the existing Rigify-Rig, the option is under the advanced options in the **Rigify Button** menu. It's important that the old rig is visible, otherwise it will create a new one.
 
