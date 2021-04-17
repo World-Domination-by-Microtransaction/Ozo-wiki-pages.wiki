@@ -37,7 +37,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 
 ## Texturing
-### Texturing in Blender for simple models
+### Texturing directly inside Blender for simple models
 ### Going from Blender into Substance & Baking the Maps
 ### Texturing in Substance Painter
 ### Exporting the Textures from Substance Painter & Setting up the Materials in Blender
