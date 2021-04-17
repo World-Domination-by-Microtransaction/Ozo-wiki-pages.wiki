@@ -55,7 +55,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 - To then recalculate automatic weight painting for only a part of the model (for example for the newly added bones), you can multiple select the Rig and then the mesh in object mode and then switch to weight painting mode. This will allow you to select bones inside the weight painting mode with _ctrl_ too see their weight paintings. You can multiple select several bones with _shift click_. Select the bones you want to recalculate the weight painting for and choose **Assign automatic from Bones** from the **weights** menu.
 
-- If you already have animations for your character, you will have to control if they still work and maybe you'll have to change them.
+- If you already have animations for your character, you will have to control if they still work probably adjust them.
 
 ## Animating the Character
 ### How to change Animations later
