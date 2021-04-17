@@ -49,7 +49,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
-- Wehn you change the original Armature, you will have to regenerate the Rigify-Rig. Before doing that, unparent all your meshes that are currently in the old Rigify-Rig and then multiple select all of the meshes. Delete the empty **Armature Deform Modifier** on the that last selected mesh and press **Make Links** from the **Object **Menu (in object mode).
+- Wehn you change the original Armature, you will have to regenerate the Rigify-Rig. Before doing that, unparent all your meshes that are currently in the old Rigify-Rig and then multiple select all of the meshes. Delete the empty **Armature Deform Modifier** on the that last selected mesh and press **Make Links** from the **Object** Menu (in object mode).
 
 - When changing the original Armature and then regenerating the Rigify-Rig you can overwrite the old rig, the option is under the advanced options in the **Rigify Button** menu. It's important that the old rig is visible, otherwise it will create a new one.
 
