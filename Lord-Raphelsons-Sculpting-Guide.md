@@ -1,4 +1,4 @@
-# Lord Raphelsons Sculpting Guide - How to transform a drawing into an game asset inside Unity 
+# How to transform a drawing into an game asset inside Unity 
 
 I'm summarizing the things I learned while learning how to sculpt in blender. This articles isn't a complete step by step guide, its just a rough outline that may help the future me or someone else when going through this process.
 
