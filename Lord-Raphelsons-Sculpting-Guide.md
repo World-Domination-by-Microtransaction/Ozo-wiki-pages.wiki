@@ -16,3 +16,41 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 
 ## Setup in Blender
+
+
+## Creating the basic Shapes
+
+
+## Sculpting Rough
+
+
+## Sculpting Detailed
+
+
+## Retopo & Multires Modifiers
+
+
+## Adding Clothing & Items
+
+
+## Creating the UV Maps
+
+
+## Texturing
+### Texturing in Blender for simple models
+### Going from Blender into Substance & Baking the Maps
+### Texturing in Substance Painter
+### Exporting the Textures from Substance Painter & Setting up the Materials in Blender
+### How to change Textures later
+
+
+## Rigging the Character with Rigify
+### Create the Armature
+### Generate the Rig
+### Weight Painting
+### How to change the Rig later
+
+## Animating the Character
+### How to change Animations later
+
+## Exporting the character to Unity
