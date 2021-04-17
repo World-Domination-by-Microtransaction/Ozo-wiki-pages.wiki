@@ -49,11 +49,11 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
-- When changing the original Armature and then regenerating the Rigify-Rig you can overwrite the old rig, the option is under the advanced options in the "Rigify Buttons" menu. It's important that the old rig is visible, otherwise it will create a new one.
+- When changing the original Armature and then regenerating the Rigify-Rig you can overwrite the old rig, the option is under the advanced options in the **Rigify Button** menu. It's important that the old rig is visible, otherwise it will create a new one.
 
 - If you add bones to a rig, re-parenting with empty groups will preserve the old vertex groups with their weight painting and only add new vertex groups (with no weight painting) to the new bones, which is what I was looking for.
 
-- To then recalculate automatic weight painting for only a part of the model (for example for the newly added bones), you can multiple select the Rig and then the mesh. This will allow you to select bones with _ctrl_ too see their weight. You can multiple select several bones with _shift click_ the bones you want to recalculate the weight painting for and choose **Assign automatic from Bones** from the **weights** menu.
+- To then recalculate automatic weight painting for only a part of the model (for example for the newly added bones), you can multiple select the Rig and then the mesh in object mode and then switch to weight painting mode. This will allow you to select bones inside the weight painting mode with _ctrl_ too see their weight paintings. You can multiple select several bones with _shift click_. Select the bones you want to recalculate the weight painting for and choose **Assign automatic from Bones** from the **weights** menu.
 
 ## Animating the Character
 ### How to change Animations later
