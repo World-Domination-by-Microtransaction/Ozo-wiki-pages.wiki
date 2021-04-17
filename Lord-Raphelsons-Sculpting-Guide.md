@@ -53,7 +53,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 - If you add bones to a rig, re-parenting with empty groups will preserve the old vertex groups with their weight painting and only add new vertex groups (with no weight painting) to the new bones, which is what I was looking for.
 
-- To then recalculate automatic weight painting for only a part of the model (for example for the newly added bones), you can multiple select the Rig and then the mesh. This will allow you to select bones with _ctrl_ too see their weight. You can multiple select several bones with **shift click** the bones you want to recalculate the weight painting for and choose **Assign automatic from Bones** from the **weights** menu.
+- To then recalculate automatic weight painting for only a part of the model (for example for the newly added bones), you can multiple select the Rig and then the mesh. This will allow you to select bones with _ctrl_ too see their weight. You can multiple select several bones with _shift click_ the bones you want to recalculate the weight painting for and choose **Assign automatic from Bones** from the **weights** menu.
 
 ## Animating the Character
 ### How to change Animations later
