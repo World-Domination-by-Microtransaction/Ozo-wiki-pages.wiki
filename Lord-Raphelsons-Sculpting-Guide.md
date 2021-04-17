@@ -1,6 +1,6 @@
 # How to transform a drawing into an game asset
 
-I'm summarizing my experiences while learning how to sculpt in blender and then setting it up in unity. This articles isn't a complete step by step guide, its just a rough outline that may help the future me or someone else when going through this process.
+I'm summarizing my experiences while learning how to sculpt in blender. This articles isn't a complete step by step guide, its just a rough outline that may help the future me or someone else when going through this process.
 
 I really recommend using a drawing tablet for sculpting.
 
