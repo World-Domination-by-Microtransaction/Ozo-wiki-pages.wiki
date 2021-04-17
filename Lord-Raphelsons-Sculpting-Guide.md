@@ -12,7 +12,7 @@ Try to be as precise as possible, it helps a lot later to know as many details o
 
 I recommend drawing directly in Photoshop (good brushes) if you have a drawing tablet, you can keep drawing on new layers and fade out the old ones until you're happy with shape. At first sketch roughly and then add details to the characters like coloring, clothing, equipment...
 
-Then create an orthogonal front- and sideview of the character with the right proportions, those sketches should be scaled the same and correctly. Those images will be our blueprints inside Blender that will 
+Then create an orthogonal front- and sideview of the character with the right proportions, those sketches should be scaled the same and be matching in proportions (have correct proportions). Those images will be our blueprints inside Blender that will 
 
 
 ## Setup in Blender
