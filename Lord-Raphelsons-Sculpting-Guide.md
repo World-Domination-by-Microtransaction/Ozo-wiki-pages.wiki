@@ -18,7 +18,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ## Setup in Blender
 
 
-## Creating the basic Shapes
+## Creating the Basic Shapes
 
 
 ## Sculpting Rough
