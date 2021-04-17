@@ -51,7 +51,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### How to change the Rig later
 - Wehn you change the original Armature, you will have to regenerate the Rigify-Rig. Before doing that, unparent all your meshes that are currently in the old Rigify-Rig and then multiple select all of the meshes. Delete the empty **Armature Deform** modifier on the that last selected mesh and press **Make Links** from the **Object** Menu (in object mode) and then choose **Modifiers**.
 
-- When changing the original Armature and then regenerating the Rigify-Rig you can overwrite the old rig, the option is under the advanced options in the **Rigify Button** menu. It's important that the old rig is visible, otherwise it will create a new one.
+- When regenerating the Rigify-Rig you can directly overwrite the old rig, the option is under the advanced options in the **Rigify Button** menu. It's important that the old rig is visible, otherwise it will create a new one.
 
 - If you add bones to a rig, re-parenting with **Empty Groups** will preserve the old vertex groups with their weight painting and only add new vertex groups (with no weight painting) to the new bones, which is what I was looking for.
 
