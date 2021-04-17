@@ -49,7 +49,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
-- When changing the original Armature and then regenerating the Rigify-Rig you should overwrite the old rig, you can change that under the advanced options in the "Rigify Buttons" menu. It's important that the old rig is visible, otherwise it will create a new one.
+- When changing the original Armature and then regenerating the Rigify-Rig you can overwrite the old rig, the option is under the advanced options in the "Rigify Buttons" menu. It's important that the old rig is visible, otherwise it will create a new one.
 
 - If you add bones to a rig, re-parenting with empty groups will preserve the old vertex groups with their weight painting and only add new vertex groups (with no weight painting) to the new bones, which is what I was looking for.
 
