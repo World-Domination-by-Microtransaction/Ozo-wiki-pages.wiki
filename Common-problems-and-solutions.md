@@ -5,7 +5,17 @@
     <strong>Problem</strong>: On windows, I can't build for linux with IL2CPP because some sysroot package is missing.
   </summary>
 
-**Solution**: Install [this package](https://docs.unity3d.com/Packages/com.unity.toolchain.win-x86_64-linux-x86_64@latest/) via the package-manager>click the plus symbol>add from git url>enter string like ```com.unity.toolchain.win-x86_64-linux-x86_64@0.1.14-preview```
+  **Solution**: Install [this package](https://docs.unity3d.com/Packages/com.unity.toolchain.win-x86_64-linux-x86_64@latest/) via the package-manager>click the plus symbol>add from git url>enter string like ```com.unity.toolchain.win-x86_64-linux-x86_64@0.1.14-preview```
+</details>
+
+<details>
+  <summary>
+    <strong>Problem</strong>: How do I update  my imported character with an additional animation.
+  </summary>
+
+  **Solution** : Replace the fbx in unity, by overwriting the existing fbx file with a new file in your OS file browser. Switch to unity, right click the object in the project window, select "reimport". Then left click it>inspector>import settings>animation tab>add a new clip, select new animation source (see picture below).
+
+![image](https://user-images.githubusercontent.com/28339986/115137981-9a6efb80-a029-11eb-86b9-851fa2456a75.png)
 </details>
 
 <details>
@@ -13,7 +23,7 @@
     <strong>Problem</strong>:
   </summary>
 
-**Solution** :
+  **Solution** :
 </details>
 
 
