@@ -3,7 +3,7 @@ If ambiguous, use 'this.' prefix.
 Source: https://stackoverflow.com/a/9782851 
 
 ### { is preceeded by a newline
-Reason: Apparently this is the case in C#.
+Reason: Apparently this is a C# [convention](https://softwareengineering.stackexchange.com/questions/236995/why-do-c-developers-newline-opening-brackets). Examples of Microsoft's [coding conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions#layout-conventions) are also like this. 
 
 ### PascalCase, camelCase, ALL_CAPS
 - PascalCase: method names, properties ([what are properties?](https://www.w3schools.com/cs/cs_properties.asp))
