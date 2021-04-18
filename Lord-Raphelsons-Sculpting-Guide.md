@@ -58,6 +58,8 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 - If you already have animations for your character, you will have to control if they still work probably adjust them.
 
+- Changing/applying the scale of the rigify rig afterwards turned out extremely difficult/impossible. Even after trying to rescale the original armature and then generating a new rigify rig and then re-parenting the old resized mesh with empty groups I had weird distortions. I think it's probably easier to rescale later in the game engine then trying to rescale the rigify rig. So a lot of care should be taken to control the dimensions of your character for the original armature and the mesh before turning it into a rigify rig since this problem is completely avoidable this way.
+
 ## Animating the Character
 ### How to change Animations later
 
