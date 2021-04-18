@@ -44,6 +44,8 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 ## Rigging the Character with Rigify
 ### Create the Armature
+- Don't connect the Tail to the Spine, parent it with an offset and don't active the **connect chain** field, since the bone-structure of the exported rig (with the arigify plugin) will then have a well orginized single chain of bones for the tail afterwards, which is useful if you want to access the tail-bones later in unity for procedural anmiation. Otherwise the bones of the tail will be parented the wrong way around, since it will count as part of the spine.
+
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
