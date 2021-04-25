@@ -51,7 +51,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Generate the Rig, Parenting, Weight Painting & Testing
 - _How do Rigs work_: A rig deforms your mesh. The way it does that is through an armature-modifier that sits on you mesh that wants to be deformed. 
 
-- Click on the Generate Rig Button in the **Rigify Buttons** menu, this will generate the Rig that has all the fancy controllers on it.
+- Choose the armature you made and click on the Generate Rig Button in the **Rigify Buttons** menu, this will generate the Rig that has all the fancy controllers on it.
 
 - Multiple select all the meshes you want to be deformed together with the Rig and ctrl-select the Rig in the end. Then right-click and choose **Parent with automatic weights**. This will parent all the meshes, then generate vertex groups for every bone and automatically try to do the weight painting for 
 you. If you select empty groups, it will not weight paint anything and you will have to do all of this by hand. You should do it automatically and the fix problems and not do it from scratch.
