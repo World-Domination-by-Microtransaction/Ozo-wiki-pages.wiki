@@ -48,8 +48,24 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 - If you create a zombie rig out of different rig parts, join different rig parts with ctrl-j in object mode. If there are weird issues in that the joined rig moves after joining and entering edit mode, check if you have accidently made some keyframes and if so, delete them before. Also apply rotation/location/scale before joining.
 
-### Generate the Rig
-### Weight Painting
+### Generate the Rig, Parenting, Weight Painting & Testing
+- _How do Rigs work_: A rig deforms your mesh. The way it does that is through an armature-modifier that sits on you mesh that wants to be deformed. 
+
+- Click on the Generate Rig Button in the **Rigify Buttons** menu, this will generate the Rig that has all the fancy controllers on it.
+
+- Multiple select all the meshes you want to be deformed together with the Rig and ctrl-select the Rig in the end. Then right-click and choose **Parent with automatic weights**. This will parent all the meshes, then generate vertex groups for every bone and automatically try to do the weight painting for 
+you. If you select empty groups, it will not weight paint anything and you will have to do all of this by hand. You should do it automatically and the fix problems and not do it from scratch.
+
+- _Weight Painting_: In order for the mesh to deform with the Rig, you need to "tell" the mesh which bones have how much influence on the deformation of the mesh. This is done with weight painting, which is a mode in blender similar to the edit mode. In order to enter this mode you need to select a mesh (not a rig) and then select the mode from the mode-selection menu on the top left in the viewport. Every bone needs to have a vertex group, these are automatically created when you parent the meshes to the rig (with the right option, like for example automatic weights or empty groups). In the weight painting mode, you select a vertex group with the name of a bone and then you paint on the mesh with colors to signalize how much influence the bone has. 
+
+- When weight painting its sometimes a good idea (especially for thinner areas of the mesh) to ensure that the **Front Faces Only** option is deselected. This will make it so you paint on both sides of the mesh at the same time and apply the weights the same.
+
+- When weight painting you can at first select an rig and then the mesh and if you enter weight paining like this you can ctrl- select bones to see their influece (in the backround blender is just selecting the right vertex gruops that belong to that bone) and paint the weight for that specific bone. **Important**: If you use a rigify rig, you will have to select the right bone layer first, its the one with all the deform bones in it and normally this layer is disabled.
+
+- If you want to have a second mesh deform the same like you first mesh (for example a shirt) you can transfer the weight from the first mesh to the second one. In order to do so, at first you need to delete any old vertex groups from the second group, also check that there are no old armature modifiers on it (if the second mesh isn't parented anymore it wouldn't really matter since that armature wouldn't have a rig couplet to it anyways, it just clutters the modifier tab which is a minor problem). Then reparent with empty groups, so there is no weight painting on the second mesh but all the vertex groups for all the bones exist. You have to select the weighted mesh first and then the desired mesh for the transfer. Then go into weight paint mode. Change the source layers option to **By Name**, you can try out different projection methods if you want but the other settings were fine for me.
+
+- The most **important** thing now is to really test all the movements/poses you know your character is supposed to able to make. I didn't really do this enough and probably would have better made some chances to the original armature or even the mesh at this point. It is frustrating when realizing only later that your character can't really punch since the shoulders are positioned a bit weird. Fix all the problems and test if the weight painting is ok. It is possible to change things later but it is easier at this point.
+
 ### How to change the Rig later
 - When you change the original Armature and only add new bones, the easiest way do apply this change is to keep the meshes parented to the rig and regenerate the rigify rig and then overwrite the old rig. All of this is explained in more detail a bit later, but in essence all you have to do is afterwards is, reparent with empty group. Go into the rig and change the bone-layers from the controller layers into the deform layers, so you can see all the deform layers. Multiple select the rig and then the the mesh and enter weight painting. Shift select all the new bones and under the weigts menu assign "assing automatic from bones". If your character is made out of several meshes parented to one rig, you will have to redo this for all meshes being affected by the new bones.
 
