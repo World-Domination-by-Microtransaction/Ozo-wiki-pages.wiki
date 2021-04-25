@@ -46,6 +46,8 @@ Then create an orthogonal front- and sideview of the character with the right pr
 ### Create the Armature
 - Don't connect the Tail to the Spine, parent it with an offset and don't active the **connect chain** field, since the bone-structure of the exported rig (with the arigify plugin) will then have a well orginized single chain of bones for the tail afterwards, which is useful if you want to access the tail-bones later in unity for procedural anmiation. Otherwise the bones of the tail will be parented the wrong way around, since it will count as part of the spine.
 
+- If you create a zombie rig out of different rig parts, join different rig parts with ctrl-j in object mode. If there are weird issues in that the joined rig moves after joining and entering edit mode, check if you have accidently made some keyframes and if so, delete them before. Also apply rotation/location/scale before joining.
+
 ### Generate the Rig
 ### Weight Painting
 ### How to change the Rig later
@@ -61,6 +63,8 @@ Then create an orthogonal front- and sideview of the character with the right pr
 - If you already have animations for your character, you will have to control if they still work probably adjust them.
 
 - Changing/applying the scale of the rigify rig afterwards turned out extremely difficult/impossible. Even after trying to rescale the original armature and then generating a new rigify rig and then re-parenting the old resized mesh with empty groups I had weird distortions. I think it's probably easier to rescale later in the game engine then trying to rescale the rigify rig. So a lot of care should be taken to control the dimensions of your character for the original armature and the mesh before turning it into a rigify rig since this problem is completely avoidable this way.
+
+- If you add fingers in a later step and the hand already has been weight painted before. Assign automatic weight painting to the hand and the new bones together. Otherwise if you only assign weight painting to the new bones, the fingers will pose/deform weird/not strong enough.
 
 ## Animating the Character
 ### How to change Animations later
