@@ -84,6 +84,8 @@ you. If you select empty groups, it will not weight paint anything and you will 
 - If you add fingers in a later step and the hand already has been weight painted before. Assign automatic weight painting to the hand and the new bones together. Otherwise if you only assign weight painting to the new bones, the fingers will pose/deform weird/not strong enough.
 
 ## Animating the Character
+- If you use stretch bones or scaled bones. Take care to not accidently stretch IK and FK bones at the same time, this led to weird stretching in unity while everything seemed fine in blender.
+
 ### How to change Animations later
 
 ## Exporting the character to Unity
