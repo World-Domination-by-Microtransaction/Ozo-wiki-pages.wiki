@@ -44,7 +44,11 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 ## Rigging the Character with Rigify
 ### Create the Armature
+- Use enough Spine Bones, It will make it a bit easier to use IK systems in the game engine later. I think I only used two and my IK system had problems aiming the upper body without deforming the mesh too much.
+
 - Don't connect the Tail to the Spine, parent it with an offset and don't active the **connect chain** field, since the bone-structure of the exported rig (with the arigify plugin) will then have a well orginized single chain of bones for the tail afterwards, which is useful if you want to access the tail-bones later in unity for procedural anmiation. Otherwise the bones of the tail will be parented the wrong way around, since it will count as part of the spine.
+
+- **TODO:** There still is a problem, the bone that the tail is attached to can not be animated with procedural animation later in Unity when using "Tail Animator 2" for procedural animations. I didn't figure out yet how to solve this problem. Maybe trying to avoid parenting the tail to Spine altogether but that's problematic since it still would have to follow the hips movements... 
 
 - If you create a zombie rig out of different rig parts, join different rig parts with ctrl-j in object mode. If there are weird issues in that the joined rig moves after joining and entering edit mode, check if you have accidently made some keyframes and if so, delete them before. Also apply rotation/location/scale before joining.
 
