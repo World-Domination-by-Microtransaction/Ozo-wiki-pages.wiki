@@ -50,7 +50,7 @@ Then create an orthogonal front- and sideview of the character with the right pr
 
 - If you create a zombie rig out of different rig parts, join different rig parts with ctrl-j in object mode. If there are weird issues in that the joined rig moves after joining and entering edit mode, check if you have accidently made some keyframes and if so, delete them before. Also apply rotation/location/scale before joining.
 
-- **TODO:** There still is a problem, the bone that the tail is attached to can not be animated with procedural animation later in Unity when using "Tail Animator 2" for procedural animations. I didn't figure out yet how to solve this problem. Maybe trying to avoid parenting the tail to Spine altogether but that's problematic since it still would have to follow the hips movements... 
+- **TODO** There still is a problem: The bone that the tail is attached to can not be animated with procedural animation later in Unity when using "Tail Animator 2" for procedural animations. I didn't figure out yet how to solve this problem. Maybe trying to avoid parenting the tail to Spine altogether but that's problematic since it still would have to follow the hips movements... 
 
 ### Generate the Rig, Parenting, Weight Painting & Testing
 - _How do Rigs work_: A rig deforms your mesh. The way it does that is through an armature-modifier that sits on you mesh that wants to be deformed. 
