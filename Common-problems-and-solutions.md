@@ -26,11 +26,11 @@
 
   **Prerequisites**: The unity package in the git repo needs to have a package.json.
 
-  **Howto**: In the package manager, click on the plus, "add package from git url", enter the url like so: https://github.com/user/repo.git
+  **Howto**: In the package manager, click on the plus, "add package from git url", enter the url like so: `https://github.com/user/repo.git`
 
   **Variations**: 
-  * The package you want to install is not in the root folder of the git repo: Enter the url like so: https://github.com/user/repo.git?path=/example/folder
-  * The package you want to install is on a different branch: Enter like so: https://github.com/user/repo.git#branchName
+  * The package you want to install is not in the root folder of the git repo: Enter the url like so: `https://github.com/user/repo.git?path=/example/folder`
+  * The package you want to install is on a different branch: Enter like so: `https://github.com/user/repo.git#branchName`
 </details>
 
 <details>
